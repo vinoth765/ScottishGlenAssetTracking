@@ -216,7 +216,7 @@ namespace ScottishGlenAssetTracking
             {
                 try
                 {
-                    systemNameTextBox.Text = "VINOTH-PC";
+                    systemNameTextBox.Text = Environment.MachineName;
                     ipAddressTextBox.Text = GetLocalIPAddress();
 
                     using (ManagementObjectSearcher searcher =
